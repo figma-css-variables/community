@@ -228,7 +228,7 @@ All Git provider data (token, owner, repository, etc.) is stored **locally** on 
 
 <br />
 
-When checking subscription status, the plugin sends your **user ID** to verify your access. No email or personal information is sent. Usage analytics use a separate random identifier generated on your device, not linked to your user ID or your subscription. See [Privacy](PRIVACY.md).
+When checking subscription status, the plugin sends your **user ID** to verify your access. No email or personal information is sent. Usage analytics use a separate random identifier, not linked to your account. See [Privacy](PRIVACY.md).
 
 </details>
 

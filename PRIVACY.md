@@ -12,7 +12,7 @@
 | Usage data (features, version, platform)   | Analytics          | PostHog (EU, no cookies) |
 | Error reports (hashed user ID, error type) | Error tracking     | Sentry (EU)              |
 
-Payments are handled by **Stripe**. Git tokens are stored locally on your machine only.
+Analytics use a random identifier, not linked to your account or subscription. Payments are handled by **Stripe**. Git tokens are stored locally on your machine only.
 
 **Legal basis:** Contract performance (subscription) and legitimate interest (analytics, error tracking).
 
