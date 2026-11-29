@@ -9,6 +9,18 @@ Export your design tokens to **9 languages** — from CSS to TypeScript, SwiftUI
 
 ![Design Tokens Export & Deploy](https://yoriiis.github.io/cdn/static/figma-css-variables/cover-1.png)
 
+## Free and Pro
+
+|                          | Free                                | Pro                          |
+| ------------------------ | ----------------------------------- | ---------------------------- |
+| Exports                  | 3 per month                         | Unlimited                    |
+| Languages and formats    | All                                 | All                          |
+| Check your variables     | Issue counts                        | Detailed breakdown           |
+| Deploy to Git            | 1 free push (one time)              | Unlimited                    |
+| Bulk export (ZIP)        | -                                   | Yes                          |
+
+**Pro costs €5/month, or €50/year (2 months free)**, the same on Figma and Penpot. Cancel anytime. See the [FAQ](FAQ.md) for details.
+
 ## Available on
 
 - <a href="https://www.figma.com/community/plugin/1474166340745390696"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/figma/ffffff"><img src="https://cdn.simpleicons.org/figma/1a1a1a" height="20" alt="Figma" /></picture> Figma CSS Variables: Design Tokens Export & Deploy</a>
