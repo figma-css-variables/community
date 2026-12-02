@@ -116,7 +116,7 @@ Nothing. Your license was automatically linked to your account. If your Pro stat
 
 <br />
 
-Go to the **Export** tab, select a collection and mode, preview the output, then click **Copy**, or **Download all** to get every selected collection and mode at once. Free includes 3 exports per month. Copy and Download all each count as one export. The counter resets 30 days after your first export.
+Go to the **Export** tab, select a collection and mode, preview the output, then click **Copy**, or **Download all** to get every selected collection and mode at once. Free includes 3 exports per month. Each copy or download counts as one export. The counter resets 30 days after your first export.
 
 **Pro users**: unlimited exports.
 
