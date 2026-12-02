@@ -104,7 +104,7 @@ Yes. Your subscription is linked to the **account** you used when subscribing (y
 
 <br />
 
-Nothing. Your license was automatically linked to your account. If your Pro status doesn't show as active, go to **Settings > Refresh** to force a status check.
+Nothing. Your license was automatically linked to your account. If your Pro status doesn't show as active, click the **Sync** button (circular arrows icon) in the plugin's navigation bar to force a status check.
 
 </details>
 
@@ -156,7 +156,7 @@ The **Download all** option (Pro) exports all selected collections at once in a 
 
 Go to the **Settings** tab and add a Git provider (**Create a token** opens the provider's token page with the right permissions where possible). Then go to the **Deploy** tab, select your provider, choose the collection modes to export, and click **Publish**. Your first push is free (one time per installation, it never resets); unlimited pushes need Pro. A failed push does not use the free one.
 
-If the subscription status doesn't update immediately after you subscribe, click the **Refresh** button in the Settings tab.
+If the subscription status doesn't update immediately after you subscribe, click the **Sync** button (circular arrows icon) in the plugin's navigation bar.
 
 </details>
 
@@ -240,9 +240,9 @@ When checking subscription status, the plugin sends your **user ID** to verify y
 
 <br />
 
-First, make sure you're logged into the same **account** used for the subscription. Then go to the **Settings** tab and click the **Refresh** button to force a status check. If it still shows Inactive, try closing and reopening the plugin.
+First, make sure you're logged into the same **account** used for the subscription. Then click the **Sync** button (circular arrows icon) in the plugin's navigation bar to force a status check. If it still shows Inactive, try closing and reopening the plugin.
 
-Activation is automatic and usually takes a few seconds. The Refresh button simply speeds up the process.
+Activation is automatic and usually takes a few seconds. The Sync button simply speeds up the process.
 
 </details>
 
