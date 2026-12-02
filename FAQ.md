@@ -116,9 +116,9 @@ Nothing. Your license was automatically linked to your account. If your Pro stat
 
 <br />
 
-Go to the **Export** tab, select a collection and mode, preview the output, then copy or download it. Free includes 3 exports per month; the counter resets 30 days after your first export.
+Go to the **Export** tab, select a collection and mode, preview the output, then copy or download it. Free includes 3 exports per month, and a ZIP of all files counts as one of them, like any other export. The counter resets 30 days after your first export.
 
-**Pro users**: unlimited exports. Downloading all files as a ZIP is available in Free too and counts as one export.
+**Pro users**: unlimited exports.
 
 </details>
 
