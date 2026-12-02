@@ -72,7 +72,7 @@ Stripe e-mails you and retries the payment automatically for about two weeks, an
 
 See the [Free and Pro table](README.md#free-and-pro) or the Pro section of the [Figma](https://www.figma.com/community/plugin/1474166340745390696) and [Penpot](https://penpot.app/penpothub/plugins/design-tokens-export-and-deploy) store pages.
 
-Free includes 3 exports per month (resets monthly), the Check tab with issue counts, and one free Git push. Pro removes the limits.
+Free includes 3 exports per month (the counter resets 30 days after your first export), the Check tab with issue counts, and one free Git push. Pro removes the limits.
 
 </details>
 
@@ -116,9 +116,9 @@ Nothing. Your license was automatically linked to your account. If your Pro stat
 
 <br />
 
-Go to the **Export** tab, select a collection and mode, preview the output, then copy or download it. Free includes 3 exports per month; the counter resets monthly.
+Go to the **Export** tab, select a collection and mode, preview the output, then copy or download it. Free includes 3 exports per month; the counter resets 30 days after your first export.
 
-**Pro users**: unlimited exports, and download all files as a ZIP.
+**Pro users**: unlimited exports. Downloading all files as a ZIP is available in Free too and counts as one export.
 
 </details>
 
@@ -142,7 +142,7 @@ The plugin applies transformations to ensure valid output for each target langua
 
 <br />
 
-The **Download all** option (Pro) exports all selected collections at once in a ZIP file. For the copy-to-clipboard option, only one mode of a collection is copied. The **Git deployment** feature (Pro) also lets you select specific collections and modes to deploy.
+The **Download all** option exports all selected collections at once in a ZIP file. For the copy-to-clipboard option, only one mode of a collection is copied. The **Git deployment** feature (Pro) also lets you select specific collections and modes to deploy.
 
 </details>
 
