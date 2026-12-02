@@ -116,7 +116,7 @@ Nothing. Your license was automatically linked to your account. If your Pro stat
 
 <br />
 
-Go to the **Export** tab, select a collection and mode, preview the output, then copy or download it. Free includes 3 exports per month, and a ZIP of all files counts as one of them, like any other export. The counter resets 30 days after your first export.
+Go to the **Export** tab, select a collection and mode, preview the output, then copy or download it. Free includes 3 exports per month. A copy or a download each counts as one export, including a ZIP of all files. The counter resets 30 days after your first export.
 
 **Pro users**: unlimited exports.
 
@@ -142,7 +142,7 @@ The plugin applies transformations to ensure valid output for each target langua
 
 <br />
 
-The **Download all** option exports all selected collections at once in a ZIP file. For the copy-to-clipboard option, only one mode of a collection is copied. The **Git deployment** feature (Pro) also lets you select specific collections and modes to deploy.
+**Download all** puts all selected collections in one ZIP file, which counts as one download. **Copy** copies one mode of a collection at a time. The **Git deployment** feature (Pro) also lets you select specific collections and modes to deploy.
 
 </details>
 
