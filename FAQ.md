@@ -116,7 +116,7 @@ Nothing. Your license was automatically linked to your account. If your Pro stat
 
 <br />
 
-Go to the **Export** tab, select a collection and mode, preview the output, then click **Copy**, or **Download all** to get every selected collection and mode at once. Free includes 3 exports per month. Each copy or download counts as one export. The counter resets 30 days after your first export.
+Go to the **Export** tab, select a collection and mode, preview the output, then click **Copy**, or **Download all** to get every selected collection and mode at once. Free includes 3 exports per month. Each Copy or Download all uses one export. The counter resets 30 days after your first export.
 
 **Pro users**: unlimited exports.
 
@@ -142,7 +142,7 @@ The plugin applies transformations to ensure valid output for each target langua
 
 <br />
 
-Yes. **Download all** gives you every selected collection and mode in one ZIP file, and counts as one export. **Copy** only takes one mode of a collection at a time, so use **Download all** for several. **Deploy** also lets you choose the collections and modes to push in one commit (one free push, then Pro).
+Yes. **Download all** gives you every selected collection and mode in one ZIP file, and uses one export. **Copy** only takes one mode of a collection at a time, so use **Download all** for several. **Deploy** also lets you choose the collections and modes to push in one commit (one free push, then Pro).
 
 </details>
 

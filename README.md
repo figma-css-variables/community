@@ -18,7 +18,7 @@ Export your design tokens to **9 languages**, from CSS to TypeScript, SwiftUI an
 | Deploy to Git               | 1 push, one-time | Unlimited           |
 | One file, all modes (Figma) | —                | CSS and Tailwind v4 |
 
-Every language, color format and Download all are in Free. Each copy or download counts as one export.
+Every language, color format and Download all are in Free. Each Copy or Download all uses one export.
 
 **Pro costs €5/month, or €50/year (2 months free)**, the same on Figma and Penpot. Cancel anytime. See the [FAQ](FAQ.md) for details.
 
