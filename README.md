@@ -5,7 +5,7 @@
 >
 > Need help? Check the [FAQ](FAQ.md) or [GitHub Discussions](https://github.com/figma-css-variables/community/discussions).
 
-Export your design tokens to **9 languages** — from CSS to TypeScript, SwiftUI, and Flutter — and deploy them directly to GitHub or GitLab.
+Export your design tokens to **9 languages** — from CSS to TypeScript, SwiftUI, and Flutter — and deploy them directly to GitHub, GitLab, Azure DevOps or Bitbucket.
 
 ![Design Tokens Export & Deploy](https://yoriiis.github.io/cdn/static/figma-css-variables/cover-1.png)
 
@@ -17,7 +17,8 @@ Export your design tokens to **9 languages** — from CSS to TypeScript, SwiftUI
 | Languages and formats    | All                                 | All                          |
 | Check your variables     | Issue counts                        | Detailed breakdown           |
 | Deploy to Git            | 1 free push (one time)              | Unlimited                    |
-| Bulk export (ZIP)        | -                                   | Yes                          |
+| Bulk export (ZIP)        | Yes (counts as one export)          | Yes                          |
+| One file for all modes   | -                                   | Yes (Figma, CSS and Tailwind v4) |
 
 **Pro costs €5/month, or €50/year (2 months free)**, the same on Figma and Penpot. Cancel anytime. See the [FAQ](FAQ.md) for details.
 
