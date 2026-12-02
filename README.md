@@ -11,14 +11,14 @@ Export your design tokens to **9 languages** — from CSS to TypeScript, SwiftUI
 
 ## Free and Pro
 
-|                          | Free                                | Pro                          |
-| ------------------------ | ----------------------------------- | ---------------------------- |
-| Exports (copy or download) | 3 per month                       | Unlimited                    |
-| Languages and formats    | All                                 | All                          |
-| Check your variables     | Issue counts                        | Detailed breakdown           |
-| Deploy to Git            | 1 free push (one time)              | Unlimited                    |
-| Download all (ZIP)       | Yes                                 | Yes                          |
-| One file for all modes   | -                                   | Yes (Figma, CSS and Tailwind v4) |
+|                             | Free             | Pro                 |
+| --------------------------- | ---------------- | ------------------- |
+| Exports                     | 3 / month        | Unlimited           |
+| Check                       | Counts only      | Full issue details  |
+| Deploy to Git               | 1 push, one-time | Unlimited           |
+| One file, all modes (Figma) | —                | CSS and Tailwind v4 |
+
+Every language, color format and Download all are in Free. A copy or a download counts as one export; Download all counts as one.
 
 **Pro costs €5/month, or €50/year (2 months free)**, the same on Figma and Penpot. Cancel anytime. See the [FAQ](FAQ.md) for details.
 
