@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Support
-    url: https://github.com/orgs/figma-css-variables/discussions
-    about: Ask the community for support
+  - name: Help and support
+    url: https://github.com/figma-css-variables/community/discussions/1
+    about: Start here. Read the FAQ, then ask the community
+  - name: FAQ
+    url: https://github.com/figma-css-variables/community/blob/main/FAQ.md
+    about: Installation, Pro, billing, export and Git deployment
