@@ -1,12 +1,12 @@
 name: Feature request
-description: "Suggest an idea or improvement for Figma CSS Variables: Design Tokens Export & Deploy"
+description: "Suggest an idea or improvement for Design Tokens Export & Deploy (Figma & Penpot)"
 title: "[Feature]: "
 labels: ["feature"]
 
 body:
   - type: markdown
     attributes:
-      value: "Thanks for suggesting a feature for Figma CSS Variables: Design Tokens Export & Deploy."
+      value: "Thanks for suggesting a feature for Design Tokens Export & Deploy."
 
   - type: markdown
     attributes:
@@ -23,12 +23,24 @@ body:
       required: true
 
   - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Figma
+        - Penpot
+        - Both
+    validations:
+      required: true
+
+  - type: dropdown
     id: scope
     attributes:
       label: Scope
       description: Which area does this feature apply to?
       options:
         - Export
+        - Check
         - Deploy
         - Settings
     validations:
@@ -41,8 +53,9 @@ body:
       description: |
         Provide more detail about the scope.
         For Export: which language (CSS, SCSS, Tailwind, TypeScript, etc.), color format, prefix, grouping?
-        For Deploy: which provider (GitHub, GitLab), branch strategy, file structure?
-        For Settings: Git provider configuration, Stripe subscription / Pro features, etc.
+        For Check: which rule or issue category?
+        For Deploy: which provider (GitHub, GitLab, Bitbucket, Azure DevOps), branch strategy, file structure?
+        For Settings: Git provider configuration, subscription / Pro features, etc.
     validations:
       required: true
 
@@ -61,9 +74,7 @@ body:
     attributes:
       label: Proposed solution
       description: |
-        Describe your proposed solution:
-        - API design (if relevant)
-        - Expected behavior
+        Describe your proposed solution and the expected behavior in the plugin.
     validations:
       required: true
 

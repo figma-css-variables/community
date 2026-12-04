@@ -17,7 +17,7 @@ Error reports include a hashed user identifier (SHA-256, one-way and irreversibl
 
 We use **PostHog** to collect anonymous usage analytics.
 
-Collected data is limited to feature usage, plugin version, and platform type. No personally identifiable information (PII) or design content is sent.
+Collected data is limited to feature usage, plugin version, and platform type, using a random identifier generated on your device, not linked to your account or subscription. No personally identifiable information (PII) or design content is sent.
 
 ### Git Providers
 
@@ -29,7 +29,7 @@ Connections occur directly between the plugin and the chosen provider. No data p
 
 The plugin periodically checks your subscription status to determine which features are available. This sends your platform user ID and platform name to our API.
 
-Payments are processed by **Stripe**. No payment data passes through our infrastructure.
+Payments are processed by **Stripe**. No payment data passes through our infrastructure. The **Manage billing** button opens the Stripe customer portal in your browser, where you sign in with the e-mail used at checkout.
 
 ## Data storage
 

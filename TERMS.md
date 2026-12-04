@@ -9,7 +9,7 @@ The plugin exports design tokens and optionally deploys them to Git providers.
 
 ## Subscription
 
-- Billed monthly via Stripe. Cancel anytime from **Settings > Manage subscription**.
+- Billed via Stripe, either monthly (€5) or yearly (€50), as chosen at checkout. The yearly plan renews every year; Stripe sends a reminder before each renewal. Cancel anytime from **Settings > Manage billing**.
 - This is a digital service that begins immediately. Under French consumer law (Art. L221-28), the right of withdrawal does not apply to digital services fully executed with your prior consent.
 - Refunds are at the Author's discretion.
 
@@ -27,7 +27,7 @@ You may not misuse the plugin for unlawful purposes, reverse engineer it, introd
 
 ## Termination
 
-You may cancel your subscription at any time; cancellation takes effect at the end of the current billing period. The Author may suspend access for non-payment or violation of these terms.
+You may cancel your subscription at any time; cancellation takes effect at the end of the current billing period (monthly or yearly), and the paid period is not refunded. The Author may suspend access for non-payment or violation of these terms.
 
 ## Changes
 

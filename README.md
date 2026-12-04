@@ -1,13 +1,26 @@
 # Design Tokens Export & Deploy
 
 > [!NOTE]
-> This repository hosts the community (FAQ, Discussions, Issues) for the **Design Tokens Export & Deploy** plugin family — available for Figma and Penpot.
+> This repository hosts the community (FAQ, Discussions, Issues) for the **Design Tokens Export & Deploy** plugin family, available for Figma and Penpot.
 >
 > Need help? Check the [FAQ](FAQ.md) or [GitHub Discussions](https://github.com/figma-css-variables/community/discussions).
 
-Export your design tokens to **9 languages** — from CSS to TypeScript, SwiftUI, and Flutter — and deploy them directly to GitHub or GitLab.
+Export your design tokens to **9 languages**, from CSS to TypeScript, SwiftUI and Flutter. Deploy them directly to GitHub, GitLab, Azure DevOps or Bitbucket.
 
 ![Design Tokens Export & Deploy](https://yoriiis.github.io/cdn/static/figma-css-variables/cover-1.png)
+
+## Free and Pro
+
+|                             | Free             | Pro                 |
+| --------------------------- | ---------------- | ------------------- |
+| Exports                     | 3 / month        | Unlimited           |
+| Check                       | Counts only      | Full issue details  |
+| Deploy to Git               | 1 push, one-time | Unlimited           |
+| One file, all modes (Figma) | —                | CSS and Tailwind v4 |
+
+Every language, color format and Download all are in Free. Each Copy or Download all uses one export.
+
+**Pro costs €5/month, or €50/year (2 months free)**, the same on Figma and Penpot. Cancel anytime. See the [FAQ](FAQ.md) for details.
 
 ## Available on
 

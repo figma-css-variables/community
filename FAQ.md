@@ -16,7 +16,7 @@
 Choose your platform:
 
 - **Figma**: Go to the [plugin page on Figma Community](https://www.figma.com/community/plugin/1474166340745390696) and click "Open in...". Then open a Figma file, go to Plugins > Figma CSS Variables: Design Tokens Export & Deploy. See [Use plugins in files from Figma](https://help.figma.com/hc/en-us/articles/360042532714-Use-plugins-in-files).
-- **Penpot**: Coming soon. Once published, go to the plugin page on [Penpot Plugin Hub](https://penpot.app/penpothub/plugins) and click **Install**. The plugin will appear in your Plugin Manager (`Ctrl + Alt + P`). See [Penpot plugins guide](https://help.penpot.app/plugins/getting-started/).
+- **Penpot**: Go to the plugin page on [Penpot Plugin Hub](https://penpot.app/penpothub/plugins/design-tokens-export-and-deploy) and click **Install**. The plugin will appear in your Plugin Manager (`Ctrl + Alt + P`). See [Penpot plugins guide](https://help.penpot.app/plugins/getting-started/).
 
 </details>
 
@@ -40,7 +40,7 @@ Check the browser's Developer Tools (right-click > Inspect > Console tab). If th
 
 <br />
 
-Click the **Subscribe** button in the plugin (visible on the Deploy or Export tab when you're not subscribed). You'll be redirected to Stripe Checkout to complete the payment. After a successful payment, your access is updated automatically.
+Click the **✦ Pro** badge in the navigation, or any upgrade button in the plugin (Export, Check or Deploy tab). Pick **Monthly (€5)** or **Yearly (€50, 2 months free)**, then complete the payment on Stripe Checkout. After a successful payment, your access is updated automatically. The price is the same on Figma and Penpot.
 
 </details>
 
@@ -50,7 +50,7 @@ Click the **Subscribe** button in the plugin (visible on the Deploy or Export ta
 
 <br />
 
-Go to the **Settings** tab and click **Manage subscription**. You'll be redirected to Stripe Customer Portal where you can update your payment method, view invoices, or cancel your subscription.
+Go to the **Settings** tab and click **Manage billing**. Stripe's customer portal opens in your browser: enter the e-mail address used at checkout, and Stripe sends you a sign-in link. There you can update your payment method, view invoices, switch between monthly and yearly, or cancel. A cancellation takes effect at the end of the period you already paid for.
 
 </details>
 
@@ -60,7 +60,7 @@ Go to the **Settings** tab and click **Manage subscription**. You'll be redirect
 
 <br />
 
-Stripe will retry the payment automatically. If the payment continues to fail, your subscription will be marked as inactive and Pro features will be locked. You can update your payment method through the Stripe Customer Portal (Settings > Manage subscription).
+Stripe e-mails you and retries the payment automatically for about two weeks, and Pro stays active meanwhile. If every retry fails, the subscription is canceled and Pro features are locked. You can update your payment method at any time from **Settings > Manage billing**.
 
 </details>
 
@@ -70,9 +70,19 @@ Stripe will retry the payment automatically. If the payment continues to fail, y
 
 <br />
 
-See the Pro section on the [Figma](https://www.figma.com/community/plugin/1474166340745390696) store page for the full list of features included with a subscription. Penpot version coming soon.
+See the [Free and Pro table](README.md#free-and-pro) or the Pro section of the [Figma](https://www.figma.com/community/plugin/1474166340745390696) and [Penpot](https://penpot.app/penpothub/plugins/design-tokens-export-and-deploy) store pages.
 
-The **Export tab** (preview and copy to clipboard) remains free for all users.
+Free includes 3 exports per month (the counter resets 30 days after your first export), the Check tab with issue counts, and one free Git push. Pro removes the limits.
+
+</details>
+
+<details>
+
+<summary>How much does Pro cost?</summary>
+
+<br />
+
+€5/month, or €50/year (2 months free), on both Figma and Penpot. Prices are shown in euros; taxes may apply depending on your country.
 
 </details>
 
@@ -94,7 +104,7 @@ Yes. Your subscription is linked to the **account** you used when subscribing (y
 
 <br />
 
-Nothing. Your license was automatically linked to your account. If your Pro status doesn't show as active, go to **Settings > Refresh** to force a status check.
+Nothing. Your license was automatically linked to your account. If your Pro status doesn't show as active, click the **Sync** button (circular arrows icon) in the plugin's navigation bar to force a status check.
 
 </details>
 
@@ -106,9 +116,9 @@ Nothing. Your license was automatically linked to your account. If your Pro stat
 
 <br />
 
-Go to the **Export** tab, select a collection and mode, preview the output, then copy it to your clipboard.
+Go to the **Export** tab, select a collection and mode, preview the output, then click **Copy**, or **Download all** to get every selected collection and mode at once. Free includes 3 exports per month. Each Copy or Download all uses one export. The counter resets 30 days after your first export.
 
-**Pro users**: download all files as a ZIP.
+**Pro users**: unlimited exports.
 
 </details>
 
@@ -132,11 +142,11 @@ The plugin applies transformations to ensure valid output for each target langua
 
 <br />
 
-The **Download all** option (Pro) exports all selected collections at once in a ZIP file. For the copy-to-clipboard option, only one mode of a collection is copied. The **Git deployment** feature (Pro) also lets you select specific collections and modes to deploy.
+Yes. **Download all** gives you every selected collection and mode in one ZIP file, and uses one export. **Copy** only takes one mode of a collection at a time, so use **Download all** for several. **Deploy** also lets you choose the collections and modes to push in one commit (one free push, then Pro).
 
 </details>
 
-## 🌐 Git Deployment (Pro)
+## 🌐 Git Deployment (1 free push, then Pro)
 
 <details>
 
@@ -144,9 +154,9 @@ The **Download all** option (Pro) exports all selected collections at once in a 
 
 <br />
 
-First, subscribe via the plugin (click **Subscribe** on the Deploy or Export tab). Once subscribed, go to the **Settings** tab to add a Git provider. Then go to the **Deploy** tab, select your provider, choose the collection modes to export, and click the **Push** button.
+Go to the **Settings** tab and add a Git provider (**Create a token** opens the provider's token page with the right permissions where possible). Then go to the **Deploy** tab, select your provider, choose the collection modes to export, and click **Publish**. Your first push is free (one time per installation, it never resets); unlimited pushes need Pro. A failed push does not use the free one.
 
-If the subscription status doesn't update immediately, click the **Refresh** button in the Settings tab.
+If the subscription status doesn't update immediately after you subscribe, click the **Sync** button (circular arrows icon) in the plugin's navigation bar.
 
 </details>
 
@@ -218,7 +228,7 @@ All Git provider data (token, owner, repository, etc.) is stored **locally** on 
 
 <br />
 
-When checking subscription status, the plugin sends your **user ID** to verify your access. No email or personal information is sent.
+When checking subscription status, the plugin sends your **user ID** to verify your access. No email or personal information is sent. Usage analytics use a separate random identifier, not linked to your account. See [Privacy](PRIVACY.md).
 
 </details>
 
@@ -230,9 +240,9 @@ When checking subscription status, the plugin sends your **user ID** to verify y
 
 <br />
 
-First, make sure you're logged into the same **account** used for the subscription. Then go to the **Settings** tab and click the **Refresh** button to force a status check. If it still shows Inactive, try closing and reopening the plugin.
+First, make sure you're logged into the same **account** used for the subscription. Then click the **Sync** button (circular arrows icon) in the plugin's navigation bar to force a status check. If it still shows Inactive, try closing and reopening the plugin.
 
-Activation is automatic and usually takes a few seconds. The Refresh button simply speeds up the process.
+Activation is automatic and usually takes a few seconds. The Sync button simply speeds up the process.
 
 </details>
 
