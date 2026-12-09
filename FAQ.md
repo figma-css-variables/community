@@ -146,7 +146,7 @@ The plugin applies transformations to ensure valid output for each target langua
 Open the **Check** tab: it lists what is left out and why. The usual causes:
 
 - The variable points to a team library variable that the plugin could not read
-- Its value can't be exported (for example a unit, a calculation or a string)
+- Its value can't be exported (for example an animation variable on Figma, or a length in `rem` or in `%` on Penpot)
 - Two variables end up with the same exported name
 - On Penpot, its token set is not active
 
