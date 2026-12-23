@@ -133,6 +133,34 @@ The plugin applies transformations to ensure valid output for each target langua
 - Slashes (`/`) and spaces are replaced with hyphens (`-`) in names
 - Numeric values (FLOAT type) automatically append the `px` unit
 - Design tokens are sorted alphabetically
+- Colors with an opacity are exported with their final color
+
+</details>
+
+<details>
+
+<summary>Why is a variable missing from my export?</summary>
+
+<br />
+
+Open the **Check** tab: it lists what is left out and why. The usual causes:
+
+- The variable points to a team library variable that the plugin could not read
+- Its value can't be exported (for example an animation variable on Figma, or a length in `rem` or in `%` on Penpot)
+- Two variables end up with the same exported name
+- On Penpot, its token set is not active
+
+Text, color and effect **styles** are not exported, only variables.
+
+</details>
+
+<details>
+
+<summary>Are team library variables exported? (Figma)</summary>
+
+<br />
+
+Yes. A variable that points to a library variable is exported with the library's value, not as a reference, because the library is not part of your export. The plugin can't tell which library mode matches yours, so it uses the library's default mode. The Check tells you which one it used. To get another value, give the variable its own value.
 
 </details>
 
